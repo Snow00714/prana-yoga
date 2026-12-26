@@ -222,6 +222,25 @@ a:hover {
   filter: brightness(1.06);
 }
 
+.event-booking {
+  display: inline-block;
+  margin-top: 0.25rem;
+  padding: 0.65rem 1.5rem;
+  color: var(--cream);
+  background: linear-gradient(120deg, var(--accent-leaf), var(--sage-deep));
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(90, 143, 106, 0.35);
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.event-booking:hover {
+  color: var(--cream);
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+
 h1,
 h2,
 h3 {
